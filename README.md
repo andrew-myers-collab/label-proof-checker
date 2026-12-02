@@ -1,5 +1,7 @@
 # label-proof-checker
 
+[![ci](https://github.com/andrew-myers-collab/label-proof-checker/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/label-proof-checker/actions/workflows/ci.yml)
+
 A label proof is often checked by eye, so a wrong lot, a bad check digit, a barcode of the wrong type, or a field in the wrong place can reach print. `lpc` compares a label (an element list, or a PNG or JPEG image) with a JSON label specification and a JSON data record. It reports each difference with a rule ID. It is a second check for label designers, QA reviewers, and packaging engineers. It does not replace their review.
 
 ## Quick start
